@@ -1,0 +1,5 @@
+seed: 42
+img_size: 128
+dataset_path: data/raw/LicensePlateDataset
+project_path: .
+author: Mohamed4812
